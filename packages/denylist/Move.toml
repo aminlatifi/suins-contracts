@@ -3,9 +3,13 @@ name = "denylist"
 version = "0.0.1"
 edition = "2024.beta"
 
+# testnet
+published-at="0xa86c05fbc6371788eb31260dc5085f4bfeab8b95c95d9092c9eb86e63fae3d49"
+
 [dependencies]
 Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
 suins = { local = "../suins" }
 
 [addresses]
-denylist = "0x0"
+# testnet
+denylist = "0xa86c05fbc6371788eb31260dc5085f4bfeab8b95c95d9092c9eb86e63fae3d49"
